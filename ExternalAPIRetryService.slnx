@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="ExternalAPIRetryService.Tests/ExternalAPIRetryService.Tests.csproj" Id="3da2ae4e-f01b-46d7-838e-71d32e90498e" />
+  <Project Path="ExternalAPIRetryService/ExternalAPIRetryService.csproj" />
+</Solution>
